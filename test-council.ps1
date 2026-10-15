@@ -1,5 +1,5 @@
-﻿$KEY = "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"
-$URL = "https://openrouter.ai/api/v1/chat/completions"
+﻿$KEY 
+
 
 $lobos = @{
     "CRITICO"    = "google/gemma-3-4b-it:free"
