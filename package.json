@@ -58,6 +58,8 @@
     "vitest": "^4.1.6"
   },
   "overrides": {
+    "cross-spawn": "7.1.2",
+    "qs": "6.16.0",
     "unzipper": "0.12.5"
   }
 }
